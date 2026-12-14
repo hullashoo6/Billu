@@ -9,3 +9,9 @@ The historical corpus audit found that some bystander examples lacked the contex
 Next priorities include reproducible engine tests, live response time, robust recovery and independent Hindi review. Do not infer a trained model update from source changes.
 
 The public source tree passed 49 engine JVM tests locally with Gradle 9.3.1. The full Android distribution requires separate dependencies. Changes here need explicit review and integration into the maintained Android project. No automatic deployment runs on push.
+
+## CP046b · 14 December 2026
+
+A scheduled verification job disappeared on a Samsung reboot. Billu now checks staged files on boot, package replacement and launch. The update and launch recovered the existing fully downloaded test file. Partial download recovery over a real network after reboot requires separate verification. OfflineRecovery46 is a disposable fixture requiring device-owner authorization for any reboot.
+
+On four generated Hindi questions repeated twice in alternating order, the accelerated ARM64 decoder reduced median recognition time from 6.259 to 4.790 seconds on Samsung and 4.925 to 3.457 seconds on Lava. Both modes completed 6 of 8 attempts on Samsung and 8 of 8 on Lava. The first date on Samsung was held. These measurements are for the decoder comparison, not end-to-end human acceptance. Test further with independent speakers. No production release.
