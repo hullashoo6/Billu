@@ -15,3 +15,7 @@ The public source tree passed 49 engine JVM tests locally with Gradle 9.3.1. The
 A scheduled verification job disappeared on a Samsung reboot. Billu now checks staged files on boot, package replacement and launch. The update and launch recovered the existing fully downloaded test file. Partial download recovery over a real network after reboot requires separate verification. OfflineRecovery46 is a disposable fixture requiring device-owner authorization for any reboot.
 
 On four generated Hindi questions repeated twice in alternating order, the accelerated ARM64 decoder reduced median recognition time from 6.259 to 4.790 seconds on Samsung and 4.925 to 3.457 seconds on Lava. Both modes completed 6 of 8 attempts on Samsung and 8 of 8 on Lava. The first date on Samsung was held. These measurements are for the decoder comparison, not end-to-end human acceptance. Test further with independent speakers. No production release.
+
+## CP046b Samsung recovery | 14 December 2026
+
+Samsung passed the second reboot test. After deliberate removal of the scheduled job, automatic verification of a fully staged file finished before UI launch. The instrumented check passed and confirmed the previous file and verified copy matched the pinned digest. Injected failure cases covered a wrong digest, loader failure and stale trial marker. A healthy trial was accepted. Actual partial HTTP resumption across reboot and a real failed production upgrade remain unverified. The Samsung model was staged by USB after the network attempt stalled.
