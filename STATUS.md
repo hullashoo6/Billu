@@ -19,3 +19,9 @@ On four generated Hindi questions repeated twice in alternating order, the accel
 ## CP046b Samsung recovery | 14 December 2026
 
 Samsung passed the second reboot test. After deliberate removal of the scheduled job, automatic verification of a fully staged file finished before UI launch. The instrumented check passed and confirmed the previous file and verified copy matched the pinned digest. Injected failure cases covered a wrong digest, loader failure and stale trial marker. A healthy trial was accepted. Actual partial HTTP resumption across reboot and a real failed production upgrade remain unverified. The Samsung model was staged by USB after the network attempt stalled.
+
+## CP047 | 14 December 2026
+
+A read-only family repair parser now runs before V5 on ordinary non-pending turns. It can echo a corrected relationship, request clarification, cancel or offer guidance. It supplies no contacts, dialing or execution authority. Ambiguous kin terms can require clarification despite a matching provisional class. Other routes and pending dialogue still require separate testing.
+
+Private Android build with matching source passed :app:testDebugUnitTest, :app:assembleDebug and :app:assembleDebugAndroidTest with -PlavaCompact=true. FamilyRepairTest checks 72 generated development inputs and boundary cases. The Names47 instrumentation fixture compares generated names and optional controlled PCM with free Vosk and VaaniFast on a configured test device. No external audio, contact information or weights included here. Only use synthetic or explicitly permitted data. Clear the private test cache after inspection. No release or live-call acceptance.
