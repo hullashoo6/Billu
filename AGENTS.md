@@ -9,3 +9,5 @@ Use synthetic fixtures. Keep evaluation phrases out of training. Compare changed
 Keep immediate offline fallback. Enhanced packs should download automatically on mobile data where allowed. Verify integrity and health before switching. Preserve a working version. Treat 150 MB as a target and measure response time, RAM, storage and battery.
 
 Before closing a task update STATUS.md with changes, tests, unresolved issues, next steps and improvement opportunities. Keep previous entries. The owner maintains a separate private roadmap, results and portable handoff. Never infer private checkpoint acceptance from public source alone. For work on the owner's connected project follow the private start index and permanent closeout rules as well.
+
+Treat conversation, character behavior, recognition and device outcome as distinct acceptance checks. Review COMPANION.md and preserve previous versions, evidence and handoff instructions. Document improvement opportunities.
